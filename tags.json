@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tribal-drumz",
+  "kind": "instrument",
+  "style": "drum-machine",
+  "family": "Synth",
+  "tags": [
+    "analog-modeling",
+    "drums",
+    "step-sequencer",
+    "p-locks",
+    "ring-mod",
+    "noise"
+  ],
+  "clap": [
+    "instrument",
+    "drum-machine",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Drum|Synth"
+}

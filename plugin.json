@@ -1,0 +1,18 @@
+{
+  "name": "Tribal Drumz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "TrDz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Drum Synth",
+  "file32": "VST/tribal-drumz-arm32.so",
+  "file64": "VST/tribal-drumz-arm64.so",
+  "description": "Eleven-part analog modeling drum synthesizer with a 64-step sequencer: four percussion synths with audio-rate pitch modulation, two noise parts, hats, crash and clap calculated on the spot, an accent part, two ring modulators, cross modulation and a stereo delay whose sides feed each other. Sixteen step keys, a grid of all parts, 64 patterns, motion sequences for every knob, level, pitch, roll and chance per step, step and realtime recording, and a song of patterns. The sequencer follows the MPC's transport or runs by itself.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
